@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "name": "example-model",
+      "command": [
+        "your-agent-cli",
+        "--model",
+        "MODEL_ID",
+        "--prompt-file",
+        "{prompt}",
+        "--cwd",
+        "{workdir}"
+      ],
+      "env": {}
+    }
+  ]
+}

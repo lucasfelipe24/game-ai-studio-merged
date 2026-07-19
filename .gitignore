@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+coverage/
+playwright-report/
+test-results/
+workspace/*
+!workspace/.gitkeep
+benchmark/runs/
+output/
+*.log
+.DS_Store
+
+__pycache__/
+*.pyc

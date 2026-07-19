@@ -1,0 +1,14 @@
+{
+  "name": "game-ai-studio-merged",
+  "version": "1.0.0-integration",
+  "skills": 108,
+  "agents": 52,
+  "workflows": [
+    "FULL_GAME",
+    "RAPID_GAME"
+  ],
+  "upstream_commits": [
+    "4e64b83b5fe400b34ad3a484d9b4a6090b26d512",
+    "984023ddac0d5e27624f2baacde6105e45de375f"
+  ]
+}

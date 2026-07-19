@@ -1,0 +1,40 @@
+{
+  "bundle": "Game AI Studio Merged",
+  "generated_at": "2026-07-18",
+  "upstreams": [
+    {
+      "name": "PlayableIntelligence/game-creator",
+      "url": "https://github.com/PlayableIntelligence/game-creator",
+      "commit": "4e64b83b5fe400b34ad3a484d9b4a6090b26d512",
+      "role": "end-to-end browser-game generation, assets, audio, QA, deployment",
+      "license_note": "README declares MIT; generated games using @strudel/web may have AGPL compatibility implications."
+    },
+    {
+      "name": "Donchitos/Claude-Code-Game-Studios",
+      "url": "https://github.com/Donchitos/Claude-Code-Game-Studios",
+      "commit": "984023ddac0d5e27624f2baacde6105e45de375f",
+      "role": "studio hierarchy, design/production workflows, QA gates, rules and templates",
+      "license": "MIT"
+    }
+  ],
+  "integration_scope": {
+    "included": [
+      "model-agnostic orchestration",
+      "full-game and rapid-game workflows",
+      "agent hierarchy",
+      "100+ workflow skills",
+      "art and asset planning",
+      "audio pipeline",
+      "QA/autofix loop",
+      "2D/3D web starters",
+      "benchmark harness",
+      "Claude Code adapter",
+      "documentation templates"
+    ],
+    "omitted": [
+      "large upstream example-game binaries and media",
+      "upstream git history",
+      "third-party generated assets"
+    ]
+  }
+}

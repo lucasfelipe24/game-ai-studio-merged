@@ -1,0 +1,14 @@
+{
+  "image": {
+    "command": null,
+    "notes": "Command array or shell string via your wrapper; use placeholders {prompt_file} {output} {width} {height}."
+  },
+  "audio": {
+    "command": null,
+    "notes": "Use placeholders {prompt_file} {output} {duration}."
+  },
+  "model3d": {
+    "command": null,
+    "notes": "Use placeholders {prompt_file} {output}."
+  }
+}
